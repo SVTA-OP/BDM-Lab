@@ -1,0 +1,17 @@
+and	2
+big	2
+data	2
+fault	1
+hadoop	4
+hdfs	1
+hello	3
+is	1
+jobs	1
+management	1
+mapreduce	3
+of	1
+scalable	1
+tolerant	1
+with	1
+world	2
+yarn	1

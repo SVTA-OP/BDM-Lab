@@ -1,0 +1,2 @@
+Big data analytics uses Hadoop, HDFS, and YARN.
+Distributed storage enables fault tolerant data processing.

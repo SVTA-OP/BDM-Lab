@@ -1,0 +1,6 @@
+Found 5 items
+-rw-r--r--   1 sarav supergroup          0 2026-12-21 09:16 /user/sarav/log_output/_SUCCESS
+-rw-r--r--   1 sarav supergroup        587 2026-12-21 09:16 /user/sarav/log_output/filtered-r-00000
+-rw-r--r--   1 sarav supergroup         30 2026-12-21 09:16 /user/sarav/log_output/hour-r-00000
+-rw-r--r--   1 sarav supergroup         66 2026-12-21 09:16 /user/sarav/log_output/month-r-00000
+-rw-r--r--   1 sarav supergroup         91 2026-12-21 09:16 /user/sarav/log_output/url-r-00000

@@ -1,0 +1,2 @@
+Hadoop HDFS stores big data across distributed nodes.
+Hadoop MapReduce processes big data in parallel.

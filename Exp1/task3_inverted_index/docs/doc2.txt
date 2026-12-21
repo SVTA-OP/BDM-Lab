@@ -1,0 +1,2 @@
+YARN manages cluster resources for Hadoop applications.
+MapReduce jobs run efficiently on YARN containers.

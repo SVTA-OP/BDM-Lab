@@ -1,0 +1,4 @@
+Hadoop MapReduce processes Big Data at scale.
+A single character word like I or a works cleanly!
+
+2026 marks 3rd year BDM Lab with 100% distributed storage.

@@ -1,0 +1,3 @@
+Hello world! Hello Hadoop, hello MapReduce.
+Big Data management with Hadoop MapReduce is scalable and fault-tolerant!
+World of Big Data: Hadoop HDFS, Hadoop YARN, and MapReduce jobs.

@@ -1,0 +1,13 @@
+# Compiled Java bytecode directories
+**/classes/
+*.class
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*~
