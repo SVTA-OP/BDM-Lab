@@ -1,0 +1,13 @@
+metric,key,total,count,average
+category_revenue,Bread,13.00,3,4.33
+category_revenue,Cake,135.00,6,22.50
+category_revenue,Pastry,18.00,3,6.00
+category_revenue,Pie,60.00,4,15.00
+customer_transaction,CUST001,41.50,3,13.83
+customer_transaction,CUST002,34.50,2,17.25
+customer_transaction,CUST003,57.00,2,28.50
+customer_transaction,CUST004,72.00,2,36.00
+customer_transaction,CUST005,21.00,1,21.00
+monthly_sales,2023-01,32.50,3,10.83
+monthly_sales,2023-02,57.00,2,28.50
+monthly_sales,2023-03,136.50,5,27.30

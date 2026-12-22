@@ -1,0 +1,6 @@
+customer_id,name,email,phone,registration_date
+CUST001,John Doe,john@example.com,555-0101,2023-01-01
+CUST002,Jane Smith,jane@example.com,555-0102,2023-01-15
+CUST003,Bob Johnson,bob@example.com,555-0103,2023-02-01
+CUST004,Alice Brown,alice@example.com,555-0104,2023-02-15
+CUST005,Charlie Davis,charlie@example.com,555-0105,2023-03-01

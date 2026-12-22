@@ -1,0 +1,2 @@
+customer_id,date,frequency
+CUST001,2023-01-05,2

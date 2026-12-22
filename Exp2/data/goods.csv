@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_price,ingredients
+PROD001,Croissant,Bread,2.50,"Flour, butter, yeast, salt"
+PROD002,Baguette,Bread,3.00,"Flour, water, yeast, salt"
+PROD003,Chocolate Cake,Cake,15.00,"Flour, sugar, eggs, butter, chocolate"
+PROD004,Apple Pie,Pie,12.00,"Flour, sugar, butter, apples, cinnamon"
+PROD005,Eclair,Pastry,4.50,"Flour, butter, eggs, chocolate, cream"

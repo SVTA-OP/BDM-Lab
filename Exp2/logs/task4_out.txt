@@ -1,0 +1,6 @@
+product_id,product_name,total_units_sold
+PROD003,Chocolate Cake,9
+PROD004,Apple Pie,5
+PROD001,Croissant,4
+PROD005,Eclair,4
+PROD002,Baguette,1

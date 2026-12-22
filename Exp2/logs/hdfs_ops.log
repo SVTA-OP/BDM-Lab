@@ -1,0 +1,5 @@
+Found 4 items
+-rw-r--r--   1 lab1 supergroup        333 2026-12-22 14:19 /user/bakery/input/customers.csv
+-rw-r--r--   1 lab1 supergroup        380 2026-12-22 14:19 /user/bakery/input/goods.csv
+-rw-r--r--   1 lab1 supergroup        384 2026-12-22 14:19 /user/bakery/input/items.csv
+-rw-r--r--   1 lab1 supergroup        452 2026-12-22 14:19 /user/bakery/input/receipts.csv
